@@ -1,0 +1,39 @@
+<!-- IronLog Workout Export Document Type Definition (DTD) -->
+<!ELEMENT workoutLog (metadata, workouts)>
+<!ATTLIST workoutLog
+  version CDATA #REQUIRED
+  exportedAt CDATA #REQUIRED>
+
+<!ELEMENT metadata (app, unit, totalWorkouts, totalVolume)>
+<!ELEMENT app (#PCDATA)>
+<!ELEMENT unit (#PCDATA)>
+<!ELEMENT totalWorkouts (#PCDATA)>
+<!ELEMENT totalVolume (#PCDATA)>
+
+<!ELEMENT workouts (workout*)>
+<!ELEMENT workout (title, date, durationMinutes, totalVolume, notes?, exercises)>
+<!ATTLIST workout
+  id CDATA #REQUIRED
+  templateId CDATA #IMPLIED>
+
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT durationMinutes (#PCDATA)>
+<!ELEMENT totalVolume (#PCDATA)>
+<!ELEMENT notes (#PCDATA)>
+
+<!ELEMENT exercises (exercise*)>
+<!ELEMENT exercise (set+)>
+<!ATTLIST exercise
+  id CDATA #REQUIRED
+  name CDATA #REQUIRED
+  category CDATA #IMPLIED>
+
+<!ELEMENT set EMPTY>
+<!ATTLIST set
+  number CDATA #REQUIRED
+  type (normal|warmup|drop|failure) "normal"
+  weight CDATA #REQUIRED
+  reps CDATA #REQUIRED
+  rpe CDATA #IMPLIED
+  completed (0|1|true|false) "1">

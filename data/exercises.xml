@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<exerciseLibrary xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                 xsi:noNamespaceSchemaLocation="exercises.xsd"
+                 version="1.0"
+                 updated="2026-12-23">
+
+  <!-- CHEST -->
+  <exercise id="bench-press" category="Chest">
+    <name>Barbell Bench Press</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Pectoralis Major</primaryMuscles>
+    <secondaryMuscles>Anterior Deltoid, Triceps</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>6-8</defaultReps>
+    <instructions>Lie flat with eyes under the bar. Retract shoulder blades, grip slightly wider than shoulder width, lower smoothly to mid-chest, and drive straight up.</instructions>
+  </exercise>
+  <exercise id="incline-db-press" category="Chest">
+    <name>Incline Dumbbell Press</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Upper Pectoralis</primaryMuscles>
+    <secondaryMuscles>Anterior Deltoid, Triceps</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>8-12</defaultReps>
+    <instructions>Set bench to 30 degrees. Press dumbbells up and slightly inward over your upper chest, controlling the stretch at the bottom.</instructions>
+  </exercise>
+  <exercise id="cable-fly" category="Chest">
+    <name>Cable Chest Fly</name>
+    <equipment>Cable</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Pectoralis Major</primaryMuscles>
+    <secondaryMuscles>Anterior Deltoid</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Keep a slight bend in your elbows. Sweep arms forward in a wide arc until hands meet, squeezing the chest for a full second.</instructions>
+  </exercise>
+  <exercise id="dips" category="Chest">
+    <name>Weighted Chest Dips</name>
+    <equipment>Bodyweight</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Lower Pectoralis, Triceps</primaryMuscles>
+    <secondaryMuscles>Anterior Deltoid</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>8-12</defaultReps>
+    <instructions>Lean torso slightly forward, lower until upper arms are parallel to the floor, then push back up without locking out aggressively.</instructions>
+  </exercise>
+  <exercise id="push-ups" category="Chest">
+    <name>Push-Ups</name>
+    <equipment>Bodyweight</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Pectoralis Major</primaryMuscles>
+    <secondaryMuscles>Triceps, Core, Shoulders</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>15-20</defaultReps>
+    <instructions>Keep a rigid plank line from head to heels, lower chest close to the floor with elbows at 45 degrees, and press back to full extension.</instructions>
+  </exercise>
+
+  <!-- BACK -->
+  <exercise id="deadlift" category="Back">
+    <name>Barbell Deadlift</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Advanced</difficulty>
+    <primaryMuscles>Erector Spinae, Glutes, Hamstrings</primaryMuscles>
+    <secondaryMuscles>Lats, Traps, Forearms</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>5</defaultReps>
+    <instructions>Stand with mid-foot under the bar. Hinge hips back, brace your core hard, pull slack out of the bar, and drive the floor away to lockout.</instructions>
+  </exercise>
+  <exercise id="barbell-row" category="Back">
+    <name>Bent-Over Barbell Row</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Latissimus Dorsi, Rhomboids</primaryMuscles>
+    <secondaryMuscles>Rear Deltoid, Biceps, Lower Back</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>8-10</defaultReps>
+    <instructions>Hinge torso to roughly 45 degrees with a neutral spine. Row the bar toward your lower ribs, driving elbows past your torso.</instructions>
+  </exercise>
+  <exercise id="pull-ups" category="Back">
+    <name>Pull-Ups</name>
+    <equipment>Bodyweight</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Latissimus Dorsi</primaryMuscles>
+    <secondaryMuscles>Biceps, Rear Deltoid, Core</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>6-10</defaultReps>
+    <instructions>Start from a dead hang with shoulders depressed. Pull your chest toward the bar until your chin clears it, then lower under control.</instructions>
+  </exercise>
+  <exercise id="lat-pulldown" category="Back">
+    <name>Lat Pulldown</name>
+    <equipment>Cable</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Latissimus Dorsi</primaryMuscles>
+    <secondaryMuscles>Biceps, Teres Major</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Grip bar outside shoulder width. Pull straight down to the upper chest while keeping torso tall and elbows driving toward your hips.</instructions>
+  </exercise>
+  <exercise id="seated-cable-row" category="Back">
+    <name>Seated Cable Row</name>
+    <equipment>Cable</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Mid Back, Rhomboids</primaryMuscles>
+    <secondaryMuscles>Lats, Biceps</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Sit tall with braced core. Pull handle to sternum while squeezing shoulder blades together; avoid swinging your lower back.</instructions>
+  </exercise>
+  <exercise id="face-pull" category="Back">
+    <name>Cable Face Pull</name>
+    <equipment>Cable</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Rear Deltoid, Rotator Cuff</primaryMuscles>
+    <secondaryMuscles>Mid Traps, Rhomboids</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>15-20</defaultReps>
+    <instructions>Set rope at upper chest height. Pull rope toward your forehead while externally rotating hands so thumbs point behind you.</instructions>
+  </exercise>
+
+  <!-- LEGS -->
+  <exercise id="back-squat" category="Legs">
+    <name>Barbell Back Squat</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Quadriceps, Glutes</primaryMuscles>
+    <secondaryMuscles>Hamstrings, Core, Adductors</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>5-8</defaultReps>
+    <instructions>Brace your core and keep chest proud. Sit hips down between your heels until thighs reach parallel or below, then drive up through mid-foot.</instructions>
+  </exercise>
+  <exercise id="rdl" category="Legs">
+    <name>Romanian Deadlift</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Hamstrings, Glutes</primaryMuscles>
+    <secondaryMuscles>Erector Spinae, Forearms</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>8-10</defaultReps>
+    <instructions>Keep knees softly bent and bar close to thighs. Push hips straight back until you feel a deep hamstring stretch, then squeeze glutes forward.</instructions>
+  </exercise>
+  <exercise id="leg-press" category="Legs">
+    <name>Leg Press</name>
+    <equipment>Machine</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Quadriceps, Glutes</primaryMuscles>
+    <secondaryMuscles>Hamstrings</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Place feet shoulder width on sled. Lower until knees form roughly a 90-degree angle without lower back lifting off the pad, then press up.</instructions>
+  </exercise>
+  <exercise id="bulgarian-split-squat" category="Legs">
+    <name>Bulgarian Split Squat</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Quadriceps, Glutes</primaryMuscles>
+    <secondaryMuscles>Hamstrings, Core</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10</defaultReps>
+    <instructions>Elevate rear foot on a bench. Lower straight down until the front thigh is parallel to the floor, driving through the front heel to stand.</instructions>
+  </exercise>
+  <exercise id="leg-curl" category="Legs">
+    <name>Lying Leg Curl</name>
+    <equipment>Machine</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Hamstrings</primaryMuscles>
+    <secondaryMuscles>Calves</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Align knees with machine pivot point. Curl pad toward glutes with hips pressed into the bench, lowering slowly over 2 to 3 seconds.</instructions>
+  </exercise>
+  <exercise id="standing-calf-raise" category="Legs">
+    <name>Standing Calf Raise</name>
+    <equipment>Machine</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Gastrocnemius</primaryMuscles>
+    <secondaryMuscles>Soleus</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Pause for one second in the bottom stretch, drive high onto the balls of your feet, and hold the peak contraction briefly.</instructions>
+  </exercise>
+
+  <!-- SHOULDERS -->
+  <exercise id="overhead-press" category="Shoulders">
+    <name>Barbell Overhead Press</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Anterior Deltoid</primaryMuscles>
+    <secondaryMuscles>Lateral Deltoid, Triceps, Core</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>6-8</defaultReps>
+    <instructions>Squeeze glutes and brace abs. Press the bar straight overhead, shifting your head slightly forward once the bar clears your brow.</instructions>
+  </exercise>
+  <exercise id="db-shoulder-press" category="Shoulders">
+    <name>Seated Dumbbell Shoulder Press</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Anterior &amp; Lateral Deltoid</primaryMuscles>
+    <secondaryMuscles>Triceps</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>8-12</defaultReps>
+    <instructions>Sit on an upright bench with elbows slightly tucked forward. Press dumbbells overhead without clanging them together at the top.</instructions>
+  </exercise>
+  <exercise id="lateral-raise" category="Shoulders">
+    <name>Dumbbell Lateral Raise</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Lateral Deltoid</primaryMuscles>
+    <secondaryMuscles>Upper Traps</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Raise dumbbells out to the sides in the scapular plane until arms reach shoulder height. Control the eccentric back down slowly.</instructions>
+  </exercise>
+  <exercise id="rear-delt-fly" category="Shoulders">
+    <name>Reverse Pec Deck Fly</name>
+    <equipment>Machine</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Posterior Deltoid</primaryMuscles>
+    <secondaryMuscles>Rhomboids, Mid Traps</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Chest firmly against the pad, keep arms straight with soft elbows, and sweep handles back using your rear shoulders.</instructions>
+  </exercise>
+  <exercise id="arnold-press" category="Shoulders">
+    <name>Arnold Press</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Anterior &amp; Lateral Deltoid</primaryMuscles>
+    <secondaryMuscles>Triceps</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Start with palms facing your chin. As you press overhead, smoothly rotate wrists 180 degrees until palms face forward at the top.</instructions>
+  </exercise>
+
+  <!-- ARMS -->
+  <exercise id="barbell-curl" category="Arms">
+    <name>Barbell Bicep Curl</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Biceps Brachii</primaryMuscles>
+    <secondaryMuscles>Forearms</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Pin elbows close to your sides. Curl smoothly without rocking your hips, squeeze biceps at the top, and lower with control.</instructions>
+  </exercise>
+  <exercise id="hammer-curl" category="Arms">
+    <name>Dumbbell Hammer Curl</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Brachialis, Brachioradialis</primaryMuscles>
+    <secondaryMuscles>Biceps Brachii</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Hold dumbbells with neutral palms-in grip. Curl alternating or together while keeping upper arms completely stationary.</instructions>
+  </exercise>
+  <exercise id="incline-db-curl" category="Arms">
+    <name>Incline Dumbbell Curl</name>
+    <equipment>Dumbbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Biceps Long Head</primaryMuscles>
+    <secondaryMuscles>Forearms</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Set bench at 45 degrees and let arms hang straight behind your torso for a loaded stretch, curling without letting elbows drift forward.</instructions>
+  </exercise>
+  <exercise id="tricep-pushdown" category="Arms">
+    <name>Cable Tricep Pushdown</name>
+    <equipment>Cable</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Triceps Brachii</primaryMuscles>
+    <secondaryMuscles>None</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Anchor elbows at your ribs. Push rope or bar straight down, splitting the rope outward at full lockout for maximal contraction.</instructions>
+  </exercise>
+  <exercise id="skull-crusher" category="Arms">
+    <name>EZ-Bar Skull Crusher</name>
+    <equipment>Barbell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Triceps Long Head</primaryMuscles>
+    <secondaryMuscles>Forearms</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Lie flat on a bench, angle arms slightly back behind your head, bend only at the elbows to lower bar near forehead, and extend cleanly.</instructions>
+  </exercise>
+
+  <!-- CORE -->
+  <exercise id="plank" category="Core">
+    <name>Forearm Plank</name>
+    <equipment>Bodyweight</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Rectus Abdominis, Transverse Abdominis</primaryMuscles>
+    <secondaryMuscles>Shoulders, Glutes</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>60</defaultReps>
+    <instructions>Keep elbows directly below shoulders, tuck pelvis slightly, squeeze glutes and quads hard, and breathe steadily for the target seconds.</instructions>
+  </exercise>
+  <exercise id="hanging-leg-raise" category="Core">
+    <name>Hanging Leg Raise</name>
+    <equipment>Bodyweight</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Lower Abs, Hip Flexors</primaryMuscles>
+    <secondaryMuscles>Forearms, Obliques</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-15</defaultReps>
+    <instructions>Hang calmly from pull-up bar. Curl pelvis upward as you raise legs to parallel or higher, avoiding momentum swings.</instructions>
+  </exercise>
+  <exercise id="cable-crunch" category="Core">
+    <name>Kneeling Cable Crunch</name>
+    <equipment>Cable</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Rectus Abdominis</primaryMuscles>
+    <secondaryMuscles>Obliques</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>12-15</defaultReps>
+    <instructions>Hold rope beside your temples and keep hips fixed. Flex your spine downward, bringing elbows toward your knees.</instructions>
+  </exercise>
+  <exercise id="ab-wheel" category="Core">
+    <name>Ab Wheel Rollout</name>
+    <equipment>Other</equipment>
+    <difficulty>Advanced</difficulty>
+    <primaryMuscles>Rectus Abdominis, Core</primaryMuscles>
+    <secondaryMuscles>Lats, Shoulders</secondaryMuscles>
+    <defaultSets>3</defaultSets>
+    <defaultReps>10-12</defaultReps>
+    <instructions>Start kneeling with posterior pelvic tilt. Roll forward as far as you can without sagging your lower back, then pull back with abs.</instructions>
+  </exercise>
+
+  <!-- CARDIO -->
+  <exercise id="treadmill-incline" category="Cardio">
+    <name>Incline Treadmill Walk</name>
+    <equipment>Cardio Machine</equipment>
+    <difficulty>Beginner</difficulty>
+    <primaryMuscles>Cardiovascular, Glutes</primaryMuscles>
+    <secondaryMuscles>Calves, Hamstrings</secondaryMuscles>
+    <defaultSets>1</defaultSets>
+    <defaultReps>20</defaultReps>
+    <instructions>Set incline to 8-12% and brisk walking pace (4.5-5.5 km/h). Avoid holding handrails so your core and posterior chain stay engaged.</instructions>
+  </exercise>
+  <exercise id="rowing-machine" category="Cardio">
+    <name>Concept2 Rowing Intervals</name>
+    <equipment>Cardio Machine</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Cardiovascular, Full Body</primaryMuscles>
+    <secondaryMuscles>Lats, Quads, Core</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>500</defaultReps>
+    <instructions>Drive powerfully with legs first, lean slightly back, then pull handle to lower ribs. Reverse the sequence smoothly on the recovery.</instructions>
+  </exercise>
+  <exercise id="kettlebell-swing" category="Cardio">
+    <name>Kettlebell Swing</name>
+    <equipment>Kettlebell</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Glutes, Hamstrings, Conditioning</primaryMuscles>
+    <secondaryMuscles>Core, Shoulders, Grip</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>15-20</defaultReps>
+    <instructions>Hinge hips sharply back, then snap hips forward to float the kettlebell to chest height using lower-body power rather than arm lifting.</instructions>
+  </exercise>
+  <exercise id="battle-ropes" category="Cardio">
+    <name>Battle Rope Waves</name>
+    <equipment>Other</equipment>
+    <difficulty>Intermediate</difficulty>
+    <primaryMuscles>Conditioning, Shoulders</primaryMuscles>
+    <secondaryMuscles>Core, Forearms</secondaryMuscles>
+    <defaultSets>4</defaultSets>
+    <defaultReps>30</defaultReps>
+    <instructions>Drop into a quarter-squat athletic stance and drive alternating waves continuously for 30 seconds while bracing your midline.</instructions>
+  </exercise>
+</exerciseLibrary>

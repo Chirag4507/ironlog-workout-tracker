@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <xs:simpleType name="CategoryType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Chest"/>
+      <xs:enumeration value="Back"/>
+      <xs:enumeration value="Legs"/>
+      <xs:enumeration value="Shoulders"/>
+      <xs:enumeration value="Arms"/>
+      <xs:enumeration value="Core"/>
+      <xs:enumeration value="Cardio"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="DifficultyType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Beginner"/>
+      <xs:enumeration value="Intermediate"/>
+      <xs:enumeration value="Advanced"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="exerciseLibrary">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="exercise" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="name" type="xs:string"/>
+              <xs:element name="equipment" type="xs:string"/>
+              <xs:element name="difficulty" type="DifficultyType"/>
+              <xs:element name="primaryMuscles" type="xs:string"/>
+              <xs:element name="secondaryMuscles" type="xs:string" minOccurs="0"/>
+              <xs:element name="defaultSets" type="xs:positiveInteger"/>
+              <xs:element name="defaultReps" type="xs:string"/>
+              <xs:element name="instructions" type="xs:string"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="xs:ID" use="required"/>
+            <xs:attribute name="category" type="CategoryType" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+      <xs:attribute name="version" type="xs:string"/>
+      <xs:attribute name="updated" type="xs:date"/>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

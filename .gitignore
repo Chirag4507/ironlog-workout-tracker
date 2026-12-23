@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.vercel/
+database/gym_tracker.db
+database/gym_tracker.db-wal
+database/gym_tracker.db-shm
+.env
